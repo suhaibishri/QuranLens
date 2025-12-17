@@ -1,0 +1,9 @@
+
+{
+  "name": "QuranLens AI",
+  "description": "An advanced AI-powered Quranic verse identifier and explanation tool using Gemini OCR and analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
